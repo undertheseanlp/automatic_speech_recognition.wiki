@@ -21,21 +21,21 @@ Danh sách bài giảng
   <td>2</td>
   <td>Phonetics: Acoustic Phonetics</td>
   <td>
-    <a href="https://drive.google.com/file/d/1_nWzmzqQZtl1Oo-ao1yLYE0psqKe4P3q/view?usp=sharing">[link]</a>
+    <a href="https://drive.google.com/file/d/14wUjjSl9CzjvQt6Ad5vP2aEZ2FuWBy0S/view?usp=sharing">[link]</a>
   </td>
 </tr>
 <tr>
   <td>3</td>
   <td>Speech Recognition: Noisy Channel Model, HMMs, Forward, Viterbi, Word Error Rate</td>
   <td>
-    <a href="https://drive.google.com/file/d/1_nWzmzqQZtl1Oo-ao1yLYE0psqKe4P3q/view?usp=sharing">[link]</a>
+    <a href="https://drive.google.com/file/d/1l3aAzt176AfUUcW2-BRbHc0rWRE_0JLf/view?usp=sharing">[link]</a>
   </td>
 </tr>
 <tr>
   <td>4</td>
   <td>Speech Recognition: Advanced Decoding, Finite State Transducers</td>
   <td>
-    <a href="https://drive.google.com/file/d/1_nWzmzqQZtl1Oo-ao1yLYE0psqKe4P3q/view?usp=sharing">[link]</a>
+    <a href="https://drive.google.com/file/d/1IoSd6cxGKM-RJdQtl0u1u6m0DW1rOJJh/view?usp=sharing">[link]</a>
   </td>
 </tr>
 <tr>
