@@ -33,20 +33,13 @@ Danh sách bài giảng
 </tr>
 <tr>
   <td>4</td>
-  <td>Speech Recognition: Noisy Channel Model, HMMs, Forward, Viterbi, Word Error Rate</td>
-  <td>
-    <a href="https://drive.google.com/file/d/1_nWzmzqQZtl1Oo-ao1yLYE0psqKe4P3q/view?usp=sharing">[link]</a>
-  </td>
-</tr>
-<tr>
-  <td>5</td>
   <td>Speech Recognition: Advanced Decoding, Finite State Transducers</td>
   <td>
     <a href="https://drive.google.com/file/d/1_nWzmzqQZtl1Oo-ao1yLYE0psqKe4P3q/view?usp=sharing">[link]</a>
   </td>
 </tr>
 <tr>
-  <td>6</td>
+  <td>5</td>
   <td>Speech Recognition: GMM Acoustic Modeling and Feature Extraction</td>
   <td>
     <a href="https://drive.google.com/file/d/1_nWzmzqQZtl1Oo-ao1yLYE0psqKe4P3q/view?usp=sharing">[link]</a>
