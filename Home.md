@@ -42,7 +42,7 @@ Danh sách bài giảng
   <td>5</td>
   <td>Speech Recognition: GMM Acoustic Modeling and Feature Extraction</td>
   <td>
-    <a href="https://drive.google.com/file/d/1_nWzmzqQZtl1Oo-ao1yLYE0psqKe4P3q/view?usp=sharing">[link]</a>
+    <a href="https://drive.google.com/file/d/19G8y63mmTD4F3TiD4QUXFOCdEt2hJrhN/view?usp=sharing">[link]</a>
   </td>
 </tr>
 </table>
